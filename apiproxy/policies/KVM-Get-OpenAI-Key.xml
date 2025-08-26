@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations name="KVM-Get-OpenAI-Key" enabled="true" continueOnError="false" mapIdentifier="llm-secrets">
+  <DisplayName>KVM-Get-OpenAI-Key</DisplayName>
+  <Get assignTo="openai_api_key">
+    <Key>
+      <Parameter>openai_api_key</Parameter>
+    </Key>
+  </Get>
+</KeyValueMapOperations>

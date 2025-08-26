@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<KeyValueMapOperations name="KVM-Get-Gemini-Key" enabled="true" continueOnError="false" mapIdentifier="llm-secrets">
+  <DisplayName>KVM-Get-Gemini-Key</DisplayName>
+  <Get assignTo="gemini_api_key">
+    <Key>
+      <Parameter>gemini_api_key</Parameter>
+    </Key>
+  </Get>
+</KeyValueMapOperations>

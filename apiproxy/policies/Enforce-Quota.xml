@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Quota name="Enforce-Quota">
+  <Identifier ref="verifyapikey.Verify-API-Key.client_id"/>
+  <Allow count="1000"/>
+  <!-- 1000 calls -->
+  <Interval>1</Interval>
+  <!-- per 1 day -->
+  <TimeUnit>day</TimeUnit>
+  <Asynchronous>true</Asynchronous>
+  <SyncIntervalInSeconds>10</SyncIntervalInSeconds>
+</Quota>

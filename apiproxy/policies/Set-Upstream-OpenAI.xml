@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage name="Set-Upstream-OpenAI">
+  <Set>
+    <Headers>
+      <Header name="Authorization">Bearer {openai_api_key}</Header>
+      <Header name="Content-Type">application/json</Header>
+    </Headers>
+    <Verb>POST</Verb>
+    <Path>/v1/chat/completions</Path>
+  </Set>
+  <IgnoreUnresolvedVariables>false</IgnoreUnresolvedVariables>
+  <AssignTo type="request" createNew="false"/>
+</AssignMessage>
