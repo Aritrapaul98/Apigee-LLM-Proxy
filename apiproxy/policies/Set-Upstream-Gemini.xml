@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage name="Set-Upstream-Gemini">
+  <Set>
+    <Headers>
+      <!-- Inject Gemini API key from KVM -->
+      <Header name="Authorization">Bearer {gemini_api_key}</Header>
+      <Header name="Content-Type">application/json</Header>
+    </Headers>
+    <Verb>POST</Verb>
+    <!-- Forward to Gemini GenerateContent endpoint -->
+    <Path>/v1beta/models/gemini-pro:generateContent</Path>
+  </Set>
+  <IgnoreUnresolvedVariables>false</IgnoreUnresolvedVariables>
+  <AssignTo type="request" createNew="false"/>
+</AssignMessage>

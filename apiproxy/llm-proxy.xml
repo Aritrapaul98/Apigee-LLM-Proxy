@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="7" name="llm-proxy">
+  <DisplayName/>
+  <Description/>
+  <CreatedAt>1756228838551</CreatedAt>
+  <LastModifiedAt>1756228838551</LastModifiedAt>
+  <BasePaths>/llm</BasePaths>
+  <Policies>
+    <Policy>VA-Verify-API-Key</Policy>
+    <Policy>Enforce-Quota</Policy>
+    <Policy>Set-Upstream-OpenAI</Policy>
+    <Policy>Set-Upstream-Gemini</Policy>
+    <Policy>KVM-Get-OpenAI-Key</Policy>
+    <Policy>KVM-Get-Gemini-Key</Policy>
+  </Policies>
+  <ProxyEndpoints>
+    <ProxyEndpoint>default</ProxyEndpoint>
+  </ProxyEndpoints>
+  <TargetEndpoints>
+    <TargetEndpoint>default</TargetEndpoint>
+    <TargetEndpoint>gemini</TargetEndpoint>
+  </TargetEndpoints>
+</APIProxy>
